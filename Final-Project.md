@@ -1,0 +1,2 @@
+Welcome to the Final-Project wiki!
+This is the Java focused project where you make a page to look up movies.  I have to have a search bar and a sorting tool that work and have a spinning wheel. It has to be responsive on mobile devices.  
